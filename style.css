@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  background: black;
+  overflow: hidden;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+canvas {
+  display: block;
+}
